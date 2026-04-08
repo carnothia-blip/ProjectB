@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>장바구니 — 아이리 EYRIE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/cart.css">
+</head>
+<body>
+
+<header>
+  <a href="../index.html" class="logo">EY<span>rie</span></a>
+  <nav>
+    <a href="products.html">전체 상품</a>
+    <a href="#">베스트</a>
+    <a href="#">행사</a>
+    <a href="#">축산</a>
+    <a href="#">간편식</a>
+    <a href="#">아이리 소개</a>
+  </nav>
+  <div class="header-actions">
+    <a href="#">로그인</a>
+    <a href="#">마이페이지</a>
+    <a href="cart.html" class="cart-btn">장바구니 (3)</a>
+  </div>
+</header>
+
+<div class="page-top">
+  <div class="page-top-inner">
+    <nav class="breadcrumb">
+      <a href="../index.html">홈</a><span>›</span><strong>장바구니</strong>
+    </nav>
+    <h1 class="page-title">장바<em>구니</em></h1>
+  </div>
+  <div class="checkout-steps">
+    <div class="step active"><div class="step-num">1</div><span class="step-name">장바구니</span></div>
+    <div class="step-line"></div>
+    <div class="step"><div class="step-num">2</div><span class="step-name">주문 정보</span></div>
+    <div class="step-line"></div>
+    <div class="step"><div class="step-num">3</div><span class="step-name">결제</span></div>
+    <div class="step-line"></div>
+    <div class="step"><div class="step-num">4</div><span class="step-name">주문 완료</span></div>
+  </div>
+</div>
+
+<div class="cart-layout">
+  <!-- 왼쪽: 상품 목록 -->
+  <div class="cart-left">
+    <div class="cart-header">
+      <div class="select-all-row">
+        <div class="custom-check checked" id="allCheck">✓</div>
+        <span class="select-label">전체 선택</span>
+        <span style="color:var(--border);margin:0 8px">|</span>
+        <button class="delete-selected">선택 삭제</button>
+      </div>
+      <div class="cart-count-label">총 <strong id="itemCount">3</strong>개 상품</div>
+    </div>
+
+    <div class="cart-group-label">일반 배송 · 2–3일</div>
+
+    <div class="cart-item" id="item1">
+      <div class="item-check"><div class="custom-check checked">✓</div></div>
+      <div class="item-image"><div class="item-img-inner img-1"></div></div>
+      <div class="item-info">
+        <div class="item-brand">씨드앤씨드</div>
+        <div class="item-name">4가지 고대곡물 발효빵 750g 사워도우</div>
+        <div class="item-option">4가지 고대곡물 / 750g × 1개</div>
+      </div>
+      <div class="item-actions-col">
+        <button class="item-remove">×</button>
+        <div><div class="item-price-now" id="price1">22,000원</div></div>
+        <div class="item-qty-control">
+          <button class="item-qty-btn">−</button>
+          <div class="item-qty-val" id="qty1">1</div>
+          <button class="item-qty-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-item" id="item2">
+      <div class="item-check"><div class="custom-check checked">✓</div></div>
+      <div class="item-image"><div class="item-img-inner img-2"></div></div>
+      <div class="item-info">
+        <div class="item-brand">에그앤씨드</div>
+        <div class="item-name">프리미엄 무가당 쌍쌍화차 10팩 박스</div>
+        <div class="item-option">10팩 / 기본</div>
+      </div>
+      <div class="item-actions-col">
+        <button class="item-remove">×</button>
+        <div>
+          <div class="item-price-now" id="price2">27,000원</div>
+          <div class="item-price-was">47,000원</div>
+        </div>
+        <div class="item-qty-control">
+          <button class="item-qty-btn">−</button>
+          <div class="item-qty-val" id="qty2">1</div>
+          <button class="item-qty-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-group-label" style="margin-top:12px">직배송 · 산지 직송</div>
+
+    <div class="cart-item" id="item3">
+      <div class="item-check"><div class="custom-check checked">✓</div></div>
+      <div class="item-image"><div class="item-img-inner img-3"></div></div>
+      <div class="item-info">
+        <div class="item-brand">와일드오차드</div>
+        <div class="item-name">제주 흑돼지 한입삼겹 300g (냉동)</div>
+        <div class="item-option">300g / 냉동</div>
+      </div>
+      <div class="item-actions-col">
+        <button class="item-remove">×</button>
+        <div><div class="item-price-now" id="price3">17,700원</div></div>
+        <div class="item-qty-control">
+          <button class="item-qty-btn">−</button>
+          <div class="item-qty-val" id="qty3">1</div>
+          <button class="item-qty-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="shipping-progress">
+      <div class="shipping-msg" id="shippingMsg">
+        <strong id="remainAmt">2,300원</strong> 더 담으면 <span class="free">무료배송</span>!
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill" style="width:95%"></div>
+      </div>
+      <div class="progress-labels"><span>0원</span><span>무료배송 기준 50,000원</span></div>
+    </div>
+
+    <div class="recommend-section">
+      <div class="recommend-title">함께 담으면 좋아요</div>
+      <div class="recommend-grid">
+        <a href="#" class="rec-card">
+          <div class="rec-img rec-1"></div>
+          <div class="rec-info"><div class="rec-brand">아이리</div><div class="rec-name">유기농 그릭요거트 300g</div><div class="rec-price">10,950원</div></div>
+          <button class="rec-add">+</button>
+        </a>
+        <a href="#" class="rec-card">
+          <div class="rec-img rec-2"></div>
+          <div class="rec-info"><div class="rec-brand">이즈니</div><div class="rec-name">유기농 버터 200g</div><div class="rec-price">8,700원</div></div>
+          <button class="rec-add">+</button>
+        </a>
+        <a href="#" class="rec-card">
+          <div class="rec-img rec-3"></div>
+          <div class="rec-info"><div class="rec-brand">아이리</div><div class="rec-name">유기농 비건 두유 16팩</div><div class="rec-price">17,400원</div></div>
+          <button class="rec-add">+</button>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 오른쪽: 주문 요약 -->
+  <div class="cart-right">
+    <div class="coupon-box">
+      <div class="coupon-title">쿠폰 · 포인트</div>
+      <div class="coupon-input-row">
+        <input class="coupon-input" placeholder="쿠폰 코드 입력" type="text">
+        <button class="coupon-btn">적용</button>
+      </div>
+    </div>
+
+    <div class="summary-box">
+      <div class="summary-title">주문 요약</div>
+      <div class="summary-row"><span class="summary-key">상품 합계</span><span class="summary-val" id="subtotalDisplay">66,700원</span></div>
+      <div class="summary-row"><span class="summary-key">할인</span><span class="summary-val discount">−20,000원</span></div>
+      <div class="summary-row"><span class="summary-key">배송비</span><span class="summary-val free" id="shippingDisplay">무료</span></div>
+      <div class="summary-row"><span class="summary-key">포인트 사용</span><span class="summary-val" style="color:var(--text-muted)">0P</span></div>
+      <div class="summary-divider"></div>
+      <div class="summary-total-row">
+        <span class="total-key">최종 결제금액</span>
+        <span class="total-val" id="totalDisplay">46,700원</span>
+      </div>
+      <button class="btn-checkout">결제하기</button>
+      <a href="products.html" class="btn-continue">쇼핑 계속하기</a>
+    </div>
+
+    <div class="benefits-box">
+      <div class="benefit-row"><span class="benefit-icon">📦</span><span>5만원 이상 무료배송</span></div>
+      <div class="benefit-row"><span class="benefit-icon">🔄</span><span>수령 후 7일 이내 교환·반품</span></div>
+      <div class="benefit-row"><span class="benefit-icon">🔒</span><span>안전 결제 (KG이니시스)</span></div>
+      <div class="benefit-row"><span class="benefit-icon">🌿</span><span>친환경 패키징 사용</span></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="../index.html" class="logo">EY<span>rie</span></a>
+      <p class="footer-desc">에그앤씨드 공식몰 아이리. 유기농·무첨가·자연방목 원칙으로 엄선한 건강 식품.</p>
+      <div class="footer-social"><a href="#" class="social-link">IG</a><a href="#" class="social-link">YT</a></div>
+    </div>
+    <div class="footer-col"><h4>쇼핑</h4><ul><li><a href="products.html">전체 상품</a></li><li><a href="#">베스트</a></li><li><a href="#">행사</a></li><li><a href="#">정기배송</a></li></ul></div>
+    <div class="footer-col"><h4>카테고리</h4><ul><li><a href="#">축산</a></li><li><a href="#">간편식</a></li><li><a href="#">발효빵</a></li><li><a href="#">유제품</a></li></ul></div>
+    <div class="footer-col"><h4>고객센터</h4><ul><li><a href="#">043-878-1090</a></li><li><a href="#">평일 09:00–17:00</a></li><li><a href="#">자주 묻는 질문</a></li><li><a href="#">문의하기</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2024 (주)에그앤씨드. All rights reserved.</span>
+    <div class="footer-links"><a href="#">이용약관</a><a href="#">개인정보처리방침</a></div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/cart.js"></script>
+</body>
+</html>

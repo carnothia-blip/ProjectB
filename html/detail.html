@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4가지 고대곡물 발효빵 — 아이리 EYRIE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/detail.css">
+</head>
+<body>
+
+<header>
+  <a href="../index.html" class="logo">EY<span>rie</span></a>
+  <nav>
+    <a href="products.html">전체 상품</a>
+    <a href="#">베스트</a>
+    <a href="#">행사</a>
+    <a href="#">축산</a>
+    <a href="#">간편식</a>
+    <a href="#">아이리 소개</a>
+  </nav>
+  <div class="header-actions">
+    <a href="#">로그인</a>
+    <a href="#">마이페이지</a>
+    <a href="cart.html" class="cart-btn">장바구니 (1)</a>
+  </div>
+</header>
+
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="../index.html">홈</a><span>›</span>
+    <a href="products.html">전체 상품</a><span>›</span>
+    <a href="#">발효빵</a><span>›</span>
+    <strong>4가지 고대곡물 발효빵</strong>
+  </nav>
+</div>
+
+<div class="detail-layout">
+  <!-- 이미지 -->
+  <div class="detail-images">
+    <div class="main-image" id="mainImage">
+      <span class="image-badge">BEST</span>
+      <div class="main-image-label">사워도우<span>SOURDOUGH BREAD</span></div>
+    </div>
+    <div class="thumb-row">
+      <div class="thumb"><div class="thumb-inner thumb-1"></div></div>
+      <div class="thumb"><div class="thumb-inner thumb-2"></div></div>
+      <div class="thumb"><div class="thumb-inner thumb-3"></div></div>
+      <div class="thumb"><div class="thumb-inner thumb-4"></div></div>
+    </div>
+  </div>
+
+  <!-- 정보 -->
+  <div class="detail-info">
+    <div class="product-eyebrow">씨드앤씨드 · 발효빵</div>
+    <h1 class="product-title">4가지 고대곡물<br><em>발효빵 750g</em></h1>
+    <p class="product-subtitle">사워도우 — 밀, 물, 소금만으로 신선 제분 숙성</p>
+
+    <div class="rating-row">
+      <span class="stars">★★★★★</span>
+      <span class="rating-score">4.9</span>
+      <div class="rating-divider"></div>
+      <span class="rating-count">리뷰 128개</span>
+      <div class="rating-divider"></div>
+      <a href="#" class="review-link" data-tab-link="reviews">리뷰 보기</a>
+    </div>
+
+    <div class="price-block">
+      <div class="price-label">판매가</div>
+      <div class="price-main"><span class="price-now">22,000원</span></div>
+      <div class="price-note">회원가입 시 +2,000P 즉시 지급</div>
+    </div>
+
+    <div class="tag-row">
+      <span class="tag highlight">유기농 인증</span>
+      <span class="tag highlight">NO 첨가물</span>
+      <span class="tag highlight">야생 고대곡물</span>
+      <span class="tag">냉동</span>
+      <span class="tag">당일 발송</span>
+    </div>
+
+    <div class="option-block">
+      <div class="option-label">중량 선택</div>
+      <div class="option-btns">
+        <button class="option-btn selected">750g (1개)</button>
+        <button class="option-btn">750g × 2개 세트</button>
+        <button class="option-btn">750g × 4개 세트</button>
+      </div>
+    </div>
+
+    <div class="option-block">
+      <div class="option-label">종류 선택</div>
+      <div class="option-btns">
+        <button class="option-btn selected">4가지 고대곡물</button>
+        <button class="option-btn">고대곡물 건포도</button>
+        <button class="option-btn">사각 컷팅형</button>
+      </div>
+    </div>
+
+    <div class="qty-block">
+      <div class="option-label">수량</div>
+      <div class="qty-control">
+        <button class="qty-btn">−</button>
+        <div class="qty-value" id="qty">1</div>
+        <button class="qty-btn">+</button>
+      </div>
+    </div>
+
+    <div class="total-bar">
+      <span class="total-label">총 결제금액</span>
+      <span class="total-amount" id="total">22,000원</span>
+    </div>
+
+    <div class="cta-group">
+      <button class="btn-cart">장바구니 담기</button>
+      <button class="btn-buy">바로 구매하기</button>
+      <button class="btn-wish" id="wishBtn">
+        <span id="wishIcon">♡</span>
+        <span id="wishText">찜하기</span>
+      </button>
+    </div>
+
+    <div class="delivery-info">
+      <div class="delivery-row"><span class="delivery-key">배송비</span><span class="delivery-val"><span class="free">무료배송</span> (5만원 이상)</span></div>
+      <div class="delivery-row"><span class="delivery-key">배송일정</span><span class="delivery-val"><strong>오전 8:30 이전</strong> 결제 시 당일 발송<br>평균 1–2일 소요</span></div>
+      <div class="delivery-row"><span class="delivery-key">보관방법</span><span class="delivery-val">냉동 보관 (-18℃ 이하) · 해동 후 실온 숙성</span></div>
+      <div class="delivery-row"><span class="delivery-key">유통기한</span><span class="delivery-val">제조일로부터 60일 (냉동 상태)</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- TABS -->
+<div class="detail-tabs">
+  <div class="tab-nav">
+    <button class="tab-btn active" data-tab="detail">상품 상세</button>
+    <button class="tab-btn" data-tab="ingredient">원재료 · 영양</button>
+    <button class="tab-btn" data-tab="reviews">리뷰 (128)</button>
+    <button class="tab-btn" data-tab="faq">문의 · FAQ</button>
+  </div>
+
+  <div class="tab-content">
+    <div class="tab-panel active" id="tab-detail">
+      <div class="detail-section">
+        <div>
+          <div class="section-eyebrow">Product Story</div>
+          <h2 class="detail-section-title">씨앗처럼<br><em>건강한 시작</em></h2>
+          <p class="detail-text">씨드앤씨드의 고대곡물 발효빵은 밀, 물, 소금 세 가지만으로 만듭니다. 당일 제분한 신선한 통곡물 가루에 천연 사워도우 스타터를 배양해 천천히 발효시킵니다. 인공 이스트, 개량제, 보존제는 절대 넣지 않아요.</p>
+          <p class="detail-text">4가지 고대곡물(엠머밀·에인콘·스펠트·카무트)은 현대 밀보다 글루텐 구조가 단순해 소화가 편하고, 미네랄과 단백질 함량이 높습니다.</p>
+        </div>
+        <div class="detail-img-block"><span class="detail-img-label">Sourdough</span></div>
+      </div>
+      <div class="ingredient-grid">
+        <div class="ingredient-item"><div class="ing-icon">🌾</div><div class="ing-name">엠머밀</div><div class="ing-desc">고대 이집트 원산<br>높은 단백질·아연</div></div>
+        <div class="ingredient-item"><div class="ing-icon">🌿</div><div class="ing-name">에인콘</div><div class="ing-desc">가장 오래된 재배 밀<br>항산화 루테인 풍부</div></div>
+        <div class="ingredient-item"><div class="ing-icon">✦</div><div class="ing-name">스펠트</div><div class="ing-desc">중세 유럽 주식 곡물<br>소화 흡수 우수</div></div>
+        <div class="ingredient-item"><div class="ing-icon">🌱</div><div class="ing-name">카무트</div><div class="ing-desc">이집트 나일강 원산<br>셀레늄 함량 최고</div></div>
+        <div class="ingredient-item"><div class="ing-icon">💧</div><div class="ing-name">천연수</div><div class="ing-desc">미네랄 함량<br>최적화 정제수</div></div>
+        <div class="ingredient-item"><div class="ing-icon">🧂</div><div class="ing-name">천일염</div><div class="ing-desc">국내산 비정제<br>천연 천일염</div></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-ingredient">
+      <div class="detail-section">
+        <div>
+          <h2 class="detail-section-title">원재료 &<br><em>영양성분</em></h2>
+          <p class="detail-text">1회 제공량 100g 기준 (총 750g, 약 7.5회 제공)</p>
+          <table class="nutrition-table">
+            <tr><td>열량</td><td>248 kcal</td></tr>
+            <tr><td>탄수화물</td><td>49g</td></tr>
+            <tr><td>당류</td><td>2g</td></tr>
+            <tr><td>식이섬유</td><td>5g</td></tr>
+            <tr><td>단백질</td><td>9g</td></tr>
+            <tr><td>지방</td><td>1.2g</td></tr>
+            <tr><td>포화지방</td><td>0.2g</td></tr>
+            <tr><td>나트륨</td><td>320mg</td></tr>
+          </table>
+        </div>
+        <div>
+          <h2 class="detail-section-title">원재료명</h2>
+          <p class="detail-text">유기농 고대곡물 혼합분(엠머밀·에인콘·스펠트·카무트)(비GMO, 국내산/이탈리아산), 정제수, 천일염(국내산)</p>
+          <p class="detail-text" style="color:var(--terracotta);font-size:12px;line-height:1.8;">※ 이 제품은 밀을 사용한 제품입니다.<br>※ 인공 첨가물·보존제·이스트·개량제 무첨가<br>※ 알레르기 유발 성분: 밀 함유</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-reviews">
+      <div class="review-summary">
+        <div class="review-score-big">
+          <div class="score-number">4.9</div>
+          <div class="score-stars">★★★★★</div>
+          <div class="score-count">128개 리뷰</div>
+        </div>
+        <div class="rating-bars">
+          <div class="rating-bar-row"><span class="bar-label">5점</span><div class="bar-track"><div class="bar-fill" style="width:92%"></div></div><span class="bar-count">118</span></div>
+          <div class="rating-bar-row"><span class="bar-label">4점</span><div class="bar-track"><div class="bar-fill" style="width:6%"></div></div><span class="bar-count">7</span></div>
+          <div class="rating-bar-row"><span class="bar-label">3점</span><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div><span class="bar-count">2</span></div>
+          <div class="rating-bar-row"><span class="bar-label">2점</span><div class="bar-track"><div class="bar-fill" style="width:1%"></div></div><span class="bar-count">1</span></div>
+          <div class="rating-bar-row"><span class="bar-label">1점</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span class="bar-count">0</span></div>
+        </div>
+      </div>
+      <div class="review-list">
+        <div class="review-item">
+          <div class="review-header"><div class="reviewer-info"><div class="reviewer-avatar">김</div><div><div class="reviewer-name">김○○</div><div class="review-meta">2025.12.18 · 4가지 고대곡물 750g</div></div></div><span class="review-stars">★★★★★</span></div>
+          <p class="review-text">아이 간식으로 주기 시작했는데 진짜 재구매 계속 하고 있어요. 먹고 나서 속이 편하고 소화가 잘돼요. 무엇보다 원재료가 세 가지뿐이라는 게 믿음이 가요.</p>
+          <div class="review-product-info">구매 옵션: 750g × 1개 / 4가지 고대곡물</div>
+        </div>
+        <div class="review-item">
+          <div class="review-header"><div class="reviewer-info"><div class="reviewer-avatar">이</div><div><div class="reviewer-name">이○○</div><div class="review-meta">2025.11.30 · 4가지 고대곡물 750g</div></div></div><span class="review-stars">★★★★★</span></div>
+          <p class="review-text">정기배송으로 전환했어요. 냉동인데도 냉장 수준으로 신선하고, 전날 냉장으로 옮겨서 다음날 굽기만 하면 완벽합니다.</p>
+          <div class="review-product-info">구매 옵션: 750g × 2개 세트 / 정기배송</div>
+        </div>
+        <div class="review-item">
+          <div class="review-header"><div class="reviewer-info"><div class="reviewer-avatar">박</div><div><div class="reviewer-name">박○○</div><div class="review-meta">2025.11.14 · 고대곡물 건포도형</div></div></div><span class="review-stars">★★★★☆</span></div>
+          <p class="review-text">건포도 타입도 정말 맛있어요. 달지 않고 건포도의 자연스러운 단맛만 느껴져요. 배송 포장이 꼼꼼해서 냉동 상태로 완벽하게 도착했습니다.</p>
+          <div class="review-product-info">구매 옵션: 750g × 1개 / 고대곡물 건포도</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-faq">
+      <h2 class="detail-section-title" style="margin-bottom:36px">자주 묻는 <em>질문</em></h2>
+      <div style="display:flex;flex-direction:column;gap:2px;max-width:720px">
+        <details style="background:var(--cream);padding:20px 24px;cursor:pointer;">
+          <summary style="font-size:14px;font-weight:400;color:var(--text-main);list-style:none;display:flex;justify-content:space-between;align-items:center;">냉동 상태로 도착하는 건가요? <span style="color:var(--text-muted);font-size:18px;">+</span></summary>
+          <p style="margin-top:14px;font-size:13px;line-height:1.85;color:var(--text-muted);">네, 냉동 상태로 발송됩니다. 드시기 전날 냉장실로 옮겨 해동한 후, 먹기 직전 오븐에서 150℃ / 5분 정도 데워 드시면 갓 구운 식감으로 즐기실 수 있어요.</p>
+        </details>
+        <details style="background:var(--cream);padding:20px 24px;cursor:pointer;">
+          <summary style="font-size:14px;font-weight:400;color:var(--text-main);list-style:none;display:flex;justify-content:space-between;align-items:center;">글루텐 알레르기가 있어도 먹을 수 있나요? <span style="color:var(--text-muted);font-size:18px;">+</span></summary>
+          <p style="margin-top:14px;font-size:13px;line-height:1.85;color:var(--text-muted);">고대곡물도 글루텐을 함유하고 있습니다. 셀리악병 진단을 받으신 경우에는 섭취를 삼가세요.</p>
+        </details>
+        <details style="background:var(--cream);padding:20px 24px;cursor:pointer;">
+          <summary style="font-size:14px;font-weight:400;color:var(--text-main);list-style:none;display:flex;justify-content:space-between;align-items:center;">보관 기간은 얼마나 되나요? <span style="color:var(--text-muted);font-size:18px;">+</span></summary>
+          <p style="margin-top:14px;font-size:13px;line-height:1.85;color:var(--text-muted);">냉동 상태(-18℃)에서 제조일로부터 60일 보관 가능합니다. 해동 후에는 냉장 보관 3일 이내 섭취를 권장드립니다.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- RELATED -->
+<div class="related-section">
+  <div class="related-header">
+    <div>
+      <div class="section-eyebrow">You may also like</div>
+      <h2 class="section-title">함께 보면 <em>좋은 상품</em></h2>
+    </div>
+    <a href="products.html" class="section-link">전체 보기 →</a>
+  </div>
+  <div class="related-grid">
+    <a href="#" class="product-card"><div class="product-image"><div class="product-img-inner prod-bg-1"></div></div><div class="product-brand">씨드앤씨드</div><div class="product-name">고대곡물 건포도 발효빵 600g</div><div class="price-current">22,000원</div></a>
+    <a href="#" class="product-card"><div class="product-image"><div class="product-img-inner prod-bg-2"></div></div><div class="product-brand">아이리 · 우리울타리</div><div class="product-name">유기농 그릭요거트 300g 무가당</div><div class="price-current">10,950원</div></a>
+    <a href="#" class="product-card"><div class="product-image"><div class="product-img-inner prod-bg-3"></div></div><div class="product-brand">이즈니</div><div class="product-name">유기농 버터 200g 가염·무염</div><div class="price-current">8,700원</div></a>
+    <a href="#" class="product-card"><div class="product-image"><div class="product-img-inner prod-bg-4"></div></div><div class="product-brand">아이리</div><div class="product-name">유기농 비건 두유 190ml × 16팩</div><div class="price-current">17,400원</div></a>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="../index.html" class="logo">EY<span>rie</span></a>
+      <p class="footer-desc">에그앤씨드 공식몰 아이리. 유기농·무첨가·자연방목 원칙으로 엄선한 건강 식품.</p>
+      <div class="footer-social"><a href="#" class="social-link">IG</a><a href="#" class="social-link">YT</a></div>
+    </div>
+    <div class="footer-col"><h4>쇼핑</h4><ul><li><a href="products.html">전체 상품</a></li><li><a href="#">베스트</a></li><li><a href="#">행사</a></li><li><a href="#">정기배송</a></li></ul></div>
+    <div class="footer-col"><h4>카테고리</h4><ul><li><a href="#">축산</a></li><li><a href="#">간편식</a></li><li><a href="#">발효빵</a></li><li><a href="#">유제품</a></li></ul></div>
+    <div class="footer-col"><h4>고객센터</h4><ul><li><a href="#">043-878-1090</a></li><li><a href="#">평일 09:00–17:00</a></li><li><a href="#">자주 묻는 질문</a></li><li><a href="#">문의하기</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2024 (주)에그앤씨드. All rights reserved.</span>
+    <div class="footer-links"><a href="#">이용약관</a><a href="#">개인정보처리방침</a></div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/detail.js"></script>
+</body>
+</html>
